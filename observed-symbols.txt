@@ -1,0 +1,9 @@
+Command:
+
+  bun -e 'const elements = await Bun.file("dist/index/circuit.json").json(); for (const c of elements.filter((e) => e.type === "schematic_component")) console.log(JSON.stringify({source_component_id: c.source_component_id, symbol_name: c.symbol_name}))'
+
+Output after `bun run build index.circuit.tsx --routing-disabled --schematic-svgs`:
+
+{"source_component_id":"source_component_0","symbol_name":"diode_right"}
+{"source_component_id":"source_component_1","symbol_name":"diode_right"}
+{"source_component_id":"source_component_2","symbol_name":"zener_diode_horz"}
