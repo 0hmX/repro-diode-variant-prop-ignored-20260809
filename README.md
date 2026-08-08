@@ -12,6 +12,8 @@ bun run build index.circuit.tsx --routing-disabled --schematic-svgs
 ```
 
 Inspect `dist/index/circuit.json` or `dist/index/schematic.svg`.
+The exact extracted symbol records are preserved in
+[`observed-symbols.txt`](./observed-symbols.txt).
 
 ## Expected
 
